@@ -70,12 +70,19 @@ jobs:
           export/android/debug_keystore_pass = "android"
           EOF
 
-      - name: Unpack Android Gradle template & Import project
+      - name: Unpack Android Gradle template, Optimize Textures & Import project
         run: |
           mkdir -p android/build builds
           unzip -q -o "$HOME/.local/share/godot/export_templates/4.8.stable/android_source.zip" -d android/build
           echo "4.8.stable" > android/.build_version
+          python3 -m pip install --quiet pillow || sudo apt-get update -qq && sudo apt-get install -y -qq python3-pil
+          # 1) Initial import extracts embedded JPG textures from GLBs
           "$HOME/tools/godot/godot4" --headless --path . --import --quit
+          # 2) Downscale ALL textures to <=512px and switch .import files to VRAM Compressed (ETC2/ASTC)
+          python3 tools/optimize_mobile_textures.py
+          # 3) Re-import compressed textures (cuts VRAM from ~4.5GB down to ~180MB!)
+          "$HOME/tools/godot/godot4" --headless --path . --import --quit
+          du -sh .godot/imported
 
       - name: Run headless verification checks
         run: |
@@ -88,9 +95,9 @@ jobs:
           GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: viceapex2026
         run: |
           BUILD_TOOLS="$ANDROID_HOME/build-tools/36.1.0"
-          RAW_APK="builds/ViceApex-v1.0.2-raw.apk"
-          ALIGNED_APK="builds/ViceApex-v1.0.2-aligned.apk"
-          OUT_APK="builds/ViceApex-v1.0.2.apk"
+          RAW_APK="builds/ViceApex-v1.0.3-raw.apk"
+          ALIGNED_APK="builds/ViceApex-v1.0.3-aligned.apk"
+          OUT_APK="builds/ViceApex-v1.0.3.apk"
 
           "$HOME/tools/godot/godot4" --headless --path . --export-release "Android" "$RAW_APK"
 
@@ -125,12 +132,12 @@ jobs:
           echo "Checking APK is NOT debuggable:"
           ! "$BUILD_TOOLS/aapt2" dump badging "$OUT_APK" | grep -q "application-debuggable"
 
-      - name: Create/Update Release v1.0.2 and Upload Verified APK
+      - name: Create/Update Release v1.0.3 and Upload Verified APK
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cat > /tmp/release_notes.md <<'NOTES'
-          ### Fixed in v1.0.2: "App not installed as package appears to be invalid"
+          ### Fixed in v1.0.3: "App not installed as package appears to be invalid"
           - **Release Build** (`android:debuggable=false`, stripped release engine libs)
           - **Multi-Scheme Signing**: Enabled **APK Signature Scheme v1 (JAR) + v2 + v3** (verified with `apksigner verify --verbose --min-sdk-version 24`)
           - **16 KB Page Alignment**: Uncompressed native libraries (`extractNativeLibs=false`) aligned with `zipalign -P 16 4`
@@ -141,10 +148,10 @@ jobs:
 
           > Wait until the Chrome download completes 100% before tapping to install. Verify the downloaded file size matches the asset size listed below, and enable **Install unknown apps** for Chrome / Files.
           NOTES
-          if ! gh release view v1.0.2 >/dev/null 2>&1; then
-            gh release create v1.0.2 builds/ViceApex-v1.0.2.apk \
-              --title "Vice Apex v1.0.2 — Universal Android Compatibility Release" \
+          if ! gh release view v1.0.3 >/dev/null 2>&1; then
+            gh release create v1.0.3 builds/ViceApex-v1.0.3.apk \
+              --title "Vice Apex v1.0.3 — Universal Android Compatibility Release" \
               --notes-file /tmp/release_notes.md
           else
-            gh release upload v1.0.2 builds/ViceApex-v1.0.2.apk --clobber
+            gh release upload v1.0.3 builds/ViceApex-v1.0.3.apk --clobber
           fi

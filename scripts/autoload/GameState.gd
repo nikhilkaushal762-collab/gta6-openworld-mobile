@@ -12,7 +12,7 @@ signal weapon_changed(weapon_id: String)
 signal notification(msg: String)
 
 var language: String = "en" # "en" or "hi"
-var graphics_quality: String = "High" # "Medium", "High", "Ultra"
+var graphics_quality: String = "Medium" # "Medium", "High", "Ultra"
 var steering_mode: String = "buttons" # "buttons", "wheel", "tilt"
 var sfx_volume: float = 0.85
 

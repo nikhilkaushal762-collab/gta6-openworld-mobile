@@ -7,7 +7,7 @@ config_version=5
 
 config/name="Vice Apex"
 config/description="4km x 4km Multi-Biome Open-World Action Game with Dual-Language English & Hindi Voiceovers"
-config/version="1.0.2"
+config/version="1.0.3"
 run/main_scene="res://scenes/Main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 boot_splash/bg_color=Color(0.05, 0.03, 0.1, 1)
