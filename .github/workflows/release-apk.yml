@@ -88,9 +88,9 @@ jobs:
           GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: viceapex2026
         run: |
           BUILD_TOOLS="$ANDROID_HOME/build-tools/36.1.0"
-          RAW_APK="builds/ViceApex-v1.0.1-raw.apk"
-          ALIGNED_APK="builds/ViceApex-v1.0.1-aligned.apk"
-          OUT_APK="builds/ViceApex-v1.0.1.apk"
+          RAW_APK="builds/ViceApex-v1.0.2-raw.apk"
+          ALIGNED_APK="builds/ViceApex-v1.0.2-aligned.apk"
+          OUT_APK="builds/ViceApex-v1.0.2.apk"
 
           "$HOME/tools/godot/godot4" --headless --path . --export-release "Android" "$RAW_APK"
 
@@ -125,12 +125,12 @@ jobs:
           echo "Checking APK is NOT debuggable:"
           ! "$BUILD_TOOLS/aapt2" dump badging "$OUT_APK" | grep -q "application-debuggable"
 
-      - name: Create/Update Release v1.0.1 and Upload Verified APK
+      - name: Create/Update Release v1.0.2 and Upload Verified APK
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cat > /tmp/release_notes.md <<'NOTES'
-          ### Fixed in v1.0.1: "App not installed as package appears to be invalid"
+          ### Fixed in v1.0.2: "App not installed as package appears to be invalid"
           - **Release Build** (`android:debuggable=false`, stripped release engine libs)
           - **Multi-Scheme Signing**: Enabled **APK Signature Scheme v1 (JAR) + v2 + v3** (verified with `apksigner verify --verbose --min-sdk-version 24`)
           - **16 KB Page Alignment**: Uncompressed native libraries (`extractNativeLibs=false`) aligned with `zipalign -P 16 4`
@@ -141,10 +141,10 @@ jobs:
 
           > Wait until the Chrome download completes 100% before tapping to install. Verify the downloaded file size matches the asset size listed below, and enable **Install unknown apps** for Chrome / Files.
           NOTES
-          if ! gh release view v1.0.1 >/dev/null 2>&1; then
-            gh release create v1.0.1 builds/ViceApex-v1.0.1.apk \
-              --title "Vice Apex v1.0.1 — Universal Android Compatibility Release" \
+          if ! gh release view v1.0.2 >/dev/null 2>&1; then
+            gh release create v1.0.2 builds/ViceApex-v1.0.2.apk \
+              --title "Vice Apex v1.0.2 — Universal Android Compatibility Release" \
               --notes-file /tmp/release_notes.md
           else
-            gh release upload v1.0.1 builds/ViceApex-v1.0.1.apk --clobber
+            gh release upload v1.0.2 builds/ViceApex-v1.0.2.apk --clobber
           fi

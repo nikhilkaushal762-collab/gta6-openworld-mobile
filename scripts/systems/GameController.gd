@@ -35,12 +35,37 @@ const AIR_CAM_FOV: float = 62.0
 
 var _cam_yaw: float = 0.0
 
+var _is_loading: bool = true
+var _load_status_lbl: Label
+var _play_btn_ref: Button
+
 func _ready() -> void:
 	GameState.load_progress()
+
+	camera = Camera3D.new()
+	camera.name = "MainCamera"
+	camera.fov = FOOT_CAM_FOV
+	camera.near = 0.25
+	camera.far = 2600.0
+	camera.current = true
+	camera.position = Vector3(180, 56, 440)
+	add_child(camera)
+
+	# Build minimal UI / Title overlay FIRST so Android renders Frame 1 immediately!
+	_build_title_only()
+	call_deferred("_staged_load")
+
+func _staged_load() -> void:
+	_set_load_status("Loading 4km² Multi-Biome World...")
+	await get_tree().process_frame
 
 	world = WorldManager.new()
 	world.name = "WorldManager"
 	add_child(world)
+	await get_tree().process_frame
+
+	_set_load_status("Initializing FX & Player...")
+	await get_tree().process_frame
 
 	effects = EffectsManager.new()
 	effects.name = "EffectsManager"
@@ -52,69 +77,64 @@ func _ready() -> void:
 	var sp: Vector2 = WorldMath.LANDMARKS["spawn"]
 	player.global_position = Vector3(sp.x, WorldMath.get_terrain_height(sp.x, sp.y) + 0.8, sp.y)
 	player.setup(effects)
+	await get_tree().process_frame
 
-	camera = Camera3D.new()
-	camera.name = "MainCamera"
-	camera.fov = FOOT_CAM_FOV
-	camera.near = 0.25
-	camera.far = 2600.0
-	camera.current = true
-	add_child(camera)
+	_set_load_status("Spawning Vehicles, Aircraft & NPCs...")
+	await get_tree().process_frame
 
 	traffic = TrafficManager.new()
 	traffic.name = "TrafficManager"
 	add_child(traffic)
 	traffic.populate_world(effects, player, world)
+	await get_tree().process_frame
+
+	_set_load_status("Loading 18 Bilingual Missions...")
+	await get_tree().process_frame
 
 	missions = MissionManager.new()
 	missions.name = "MissionManager"
 	add_child(missions)
 	missions.setup(player, effects, world)
 
-	_build_ui()
+	_build_gameplay_ui()
 	_connect_signals()
 
 	# Force initial chunk populate around spawn
 	world.update_streaming_and_sky(player.global_position, 0.016)
+	_is_loading = false
+	_set_load_status("Ready! Tap PLAY")
+	if _play_btn_ref:
+		_play_btn_ref.disabled = false
+		_play_btn_ref.text = "▶ PLAY"
 	_update_camera(0.016, true)
 
-func _build_ui() -> void:
-	hud = MainHUD.new()
-	add_child(hud)
-	hud.setup(player, world)
+func _set_load_status(msg: String) -> void:
+	if _load_status_lbl:
+		_load_status_lbl.text = msg
 
-	var modal_layer := CanvasLayer.new()
-	modal_layer.layer = 10
-	add_child(modal_layer)
+var _modal_layer: CanvasLayer
 
-	map_overlay = WorldMapOverlay.new()
-	modal_layer.add_child(map_overlay)
-	map_overlay.setup(world, func():
-		return player.current_vehicle.global_position if player.current_vehicle else player.global_position
-	)
-
-	shops = ShopModals.new()
-	modal_layer.add_child(shops)
-
-	outcomes = OutcomeOverlay.new()
-	modal_layer.add_child(outcomes)
+func _build_title_only() -> void:
+	_modal_layer = CanvasLayer.new()
+	_modal_layer.layer = 10
+	add_child(_modal_layer)
 
 	# Stylized Title / Boot Splash overlay directly over live 3D neon world!
 	title_overlay = Control.new()
 	title_overlay.anchors_preset = Control.PRESET_FULL_RECT
-	modal_layer.add_child(title_overlay)
+	_modal_layer.add_child(title_overlay)
 
 	var tint := ColorRect.new()
-	tint.color = Color(0.06, 0.02, 0.14, 0.56)
+	tint.color = Color(0.06, 0.02, 0.14, 0.85)
 	tint.anchors_preset = Control.PRESET_FULL_RECT
 	title_overlay.add_child(tint)
 
 	var box := VBoxContainer.new()
 	box.set_anchors_preset(Control.PRESET_CENTER)
-	box.position = Vector2(-340, -160)
-	box.custom_minimum_size = Vector2(680, 320)
+	box.position = Vector2(-340, -180)
+	box.custom_minimum_size = Vector2(680, 360)
 	box.alignment = BoxContainer.ALIGNMENT_CENTER
-	box.add_theme_constant_override("separation", 18)
+	box.add_theme_constant_override("separation", 16)
 	title_overlay.add_child(box)
 
 	var logo := Label.new()
@@ -131,6 +151,13 @@ func _build_ui() -> void:
 	tag.add_theme_color_override("font_color", Color(0.25, 0.92, 1.0))
 	box.add_child(tag)
 
+	_load_status_lbl = Label.new()
+	_load_status_lbl.text = "Starting Vice Apex..."
+	_load_status_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_load_status_lbl.add_theme_font_size_override("font_size", 18)
+	_load_status_lbl.add_theme_color_override("font_color", Color(1.0, 0.88, 0.3))
+	box.add_child(_load_status_lbl)
+
 	var lang_row := HBoxContainer.new()
 	lang_row.alignment = BoxContainer.ALIGNMENT_CENTER
 	lang_row.add_theme_constant_override("separation", 14)
@@ -144,18 +171,39 @@ func _build_ui() -> void:
 	btn_hi.pressed.connect(func(): GameState.set_language("hi"))
 	lang_row.add_child(btn_hi)
 
-	var play_btn := Button.new()
-	play_btn.text = "▶ PLAY"
-	play_btn.custom_minimum_size = Vector2(260, 62)
+	_play_btn_ref = Button.new()
+	_play_btn_ref.text = "LOADING..."
+	_play_btn_ref.disabled = true
+	_play_btn_ref.custom_minimum_size = Vector2(260, 62)
 	var psb := StyleBoxFlat.new()
 	psb.bg_color = Color(1.0, 0.2, 0.65)
 	psb.corner_radius_top_left = 14; psb.corner_radius_top_right = 14; psb.corner_radius_bottom_left = 14; psb.corner_radius_bottom_right = 14
-	play_btn.add_theme_stylebox_override("normal", psb)
-	play_btn.add_theme_font_size_override("font_size", 28)
-	play_btn.pressed.connect(_start_game)
+	_play_btn_ref.add_theme_stylebox_override("normal", psb)
+	_play_btn_ref.add_theme_font_size_override("font_size", 28)
+	_play_btn_ref.pressed.connect(_start_game)
 	var center_play := CenterContainer.new()
-	center_play.add_child(play_btn)
+	center_play.add_child(_play_btn_ref)
 	box.add_child(center_play)
+
+func _build_gameplay_ui() -> void:
+	hud = MainHUD.new()
+	add_child(hud)
+	hud.setup(player, world)
+
+	map_overlay = WorldMapOverlay.new()
+	_modal_layer.add_child(map_overlay)
+	map_overlay.setup(world, func():
+		return player.current_vehicle.global_position if player.current_vehicle else player.global_position
+	)
+
+	shops = ShopModals.new()
+	_modal_layer.add_child(shops)
+
+	outcomes = OutcomeOverlay.new()
+	_modal_layer.add_child(outcomes)
+
+	# Keep title overlay on top until PLAY is tapped
+	_modal_layer.move_child(title_overlay, _modal_layer.get_child_count() - 1)
 
 func _start_game() -> void:
 	_game_started = true
@@ -228,6 +276,8 @@ func _on_interact() -> void:
 	GameState.notify(GameState.tr_pair("No vehicle or train nearby.", "आसपास कोई गाड़ी या ट्रेन नहीं है।"))
 
 func _process(dt: float) -> void:
+	if _is_loading or not world or not player or not effects:
+		return
 	GameState.tick_wanted(dt)
 
 	# Keep player riding train synced tightly
