@@ -1,0 +1,20 @@
+# Build outputs & APKs (uploaded to GitHub Releases, never committed to git!)
+builds/
+*.apk
+*.aab
+*.idsig
+android/
+
+# Godot engine import/cache artifacts
+.godot/
+*.tmp
+*.log
+
+# Local secrets / keystores
+*.keystore
+*.jks
+local.properties
+
+# Python cache
+__pycache__/
+*.pyc

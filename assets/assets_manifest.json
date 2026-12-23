@@ -1,0 +1,3102 @@
+{
+  "models": {
+    "models/vehicles/supercar_white.glb": {
+      "bytes": 1737412,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19986,
+      "bbox_min": [
+        -0.461,
+        -0.274,
+        -0.949
+      ],
+      "bbox_max": [
+        0.458,
+        0.272,
+        0.951
+      ],
+      "bbox_size": [
+        0.919,
+        0.546,
+        1.9
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/acc954efb46bff72fba0f3f1135e5a658b6bce6c5882ff1c2259c78f5ab1bfe4",
+      "label": "white-sports-car"
+    },
+    "models/vehicles/supercar_classic.glb": {
+      "bytes": 1770180,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19984,
+      "bbox_min": [
+        -0.431,
+        -0.275,
+        -0.949
+      ],
+      "bbox_max": [
+        0.431,
+        0.283,
+        0.953
+      ],
+      "bbox_size": [
+        0.861,
+        0.559,
+        1.902
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/ccf62d51ba387661730e1a3e973722a0258295c9f859d4754fec6b9f4bd6a578",
+      "label": "1990s-supercar"
+    },
+    "models/vehicles/coupe_sport.glb": {
+      "bytes": 1922652,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19978,
+      "bbox_min": [
+        -0.428,
+        -0.315,
+        -0.949
+      ],
+      "bbox_max": [
+        0.426,
+        0.315,
+        0.946
+      ],
+      "bbox_size": [
+        0.854,
+        0.63,
+        1.895
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/e72e8fd13e5c4ce2bd479f96b5e5c1e3d3428582ae02210429dafd17267bc854",
+      "label": "white-compact-coupe"
+    },
+    "models/vehicles/sedan_luxury.glb": {
+      "bytes": 2050436,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19996,
+      "bbox_min": [
+        -0.395,
+        -0.281,
+        -0.949
+      ],
+      "bbox_max": [
+        0.396,
+        0.283,
+        0.953
+      ],
+      "bbox_size": [
+        0.791,
+        0.563,
+        1.902
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/e3a146023527b23d8432a1e79704fb1b220296e708e4286da753edc792abec46",
+      "label": "champagne-luxury-sedan"
+    },
+    "models/vehicles/sedan_taxi.glb": {
+      "bytes": 1829016,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19984,
+      "bbox_min": [
+        -0.454,
+        -0.401,
+        -0.95
+      ],
+      "bbox_max": [
+        0.454,
+        0.406,
+        0.95
+      ],
+      "bbox_size": [
+        0.909,
+        0.807,
+        1.9
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/a39f68026f666a03216181bf42196238ec7949e3db6b2d17e5d78650990c49bf",
+      "label": "yellow-taxi-van"
+    },
+    "models/vehicles/sedan_civil.glb": {
+      "bytes": 1913556,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19968,
+      "bbox_min": [
+        -0.403,
+        -0.295,
+        -0.945
+      ],
+      "bbox_max": [
+        0.401,
+        0.299,
+        0.953
+      ],
+      "bbox_size": [
+        0.804,
+        0.594,
+        1.898
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/c7a1961ce87cbbe4b6a8f96d6ff8e64904f599ac4db0f9f88c34d061187f995a",
+      "label": "brown-sedan-car"
+    },
+    "models/vehicles/suv_rally.glb": {
+      "bytes": 2163272,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19978,
+      "bbox_min": [
+        -0.434,
+        -0.474,
+        -0.949
+      ],
+      "bbox_max": [
+        0.433,
+        0.479,
+        0.943
+      ],
+      "bbox_size": [
+        0.867,
+        0.953,
+        1.891
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/c7f629b8be7af98c4cbffd8a18c95ae96a27ab42b9f9f5666c67427e5676e486",
+      "label": "rally-raid-suv"
+    },
+    "models/vehicles/suv_military.glb": {
+      "bytes": 2275384,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19980,
+      "bbox_min": [
+        -0.485,
+        -0.548,
+        -0.946
+      ],
+      "bbox_max": [
+        0.487,
+        0.472,
+        0.954
+      ],
+      "bbox_size": [
+        0.972,
+        1.02,
+        1.9
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/1c1ca8fff6599ffa1c6c4a3865f254e98d0a50c8b233d9a6709272b0d2a39fa5",
+      "label": "military-utility-4x4"
+    },
+    "models/vehicles/muscle_car.glb": {
+      "bytes": 2262904,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19956,
+      "bbox_min": [
+        -0.376,
+        -0.31,
+        -0.959
+      ],
+      "bbox_max": [
+        0.376,
+        0.309,
+        0.951
+      ],
+      "bbox_size": [
+        0.751,
+        0.62,
+        1.911
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/63e3728e1ed8a06904fe111832a63cb8ed1b875874a087b5fb8c794310598aaa",
+      "label": "drag-racing-muscle-car"
+    },
+    "models/vehicles/police_cruiser.glb": {
+      "bytes": 2117364,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19990,
+      "bbox_min": [
+        -0.411,
+        -0.362,
+        -0.951
+      ],
+      "bbox_max": [
+        0.41,
+        0.356,
+        0.948
+      ],
+      "bbox_size": [
+        0.821,
+        0.718,
+        1.899
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/2136c33d568a82ddf37dade01a801c18a1ca017d1d22a2d797df3d7c7798d468",
+      "label": "japanese-style-police-car"
+    },
+    "models/vehicles/police_suv.glb": {
+      "bytes": 1808112,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19982,
+      "bbox_min": [
+        -0.395,
+        -0.352,
+        -0.949
+      ],
+      "bbox_max": [
+        0.394,
+        0.345,
+        0.948
+      ],
+      "bbox_size": [
+        0.789,
+        0.696,
+        1.897
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/0963349c32870fa8b314d1e69b0a6948e898cd073ddfcecebf162bdd90aaadf9",
+      "label": "police-pickup-truck"
+    },
+    "models/vehicles/fire_truck.glb": {
+      "bytes": 3174284,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19480,
+      "bbox_min": [
+        -0.323,
+        -0.345,
+        -0.953
+      ],
+      "bbox_max": [
+        0.322,
+        0.344,
+        0.95
+      ],
+      "bbox_size": [
+        0.645,
+        0.689,
+        1.903
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/61c7daffc47b9acf3967d8fe3daa4764df9d9caea1124a49dc0536a4711e4216",
+      "label": "aerial-ladder-fire-truck"
+    },
+    "models/vehicles/ambulance.glb": {
+      "bytes": 2389164,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19864,
+      "bbox_min": [
+        -0.366,
+        -0.448,
+        -0.957
+      ],
+      "bbox_max": [
+        0.368,
+        0.44,
+        0.947
+      ],
+      "bbox_size": [
+        0.734,
+        0.888,
+        1.904
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/6271198937e563155a23af5ea0aab9edacaeec7b6606665dc3c7bda1284fb0f6",
+      "label": "box-ambulance-truck"
+    },
+    "models/vehicles/tank_heavy.glb": {
+      "bytes": 2357824,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19532,
+      "bbox_min": [
+        -0.483,
+        -0.57,
+        -0.944
+      ],
+      "bbox_max": [
+        0.483,
+        0.559,
+        0.956
+      ],
+      "bbox_size": [
+        0.966,
+        1.128,
+        1.9
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/e240932d5a10f73436751e309fe11575308c4ac14ab833a35fc33056fb2c0600",
+      "label": "vintage-world-war-tank"
+    },
+    "models/vehicles/apc_armored.glb": {
+      "bytes": 2131436,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19454,
+      "bbox_min": [
+        -0.422,
+        -0.537,
+        -0.948
+      ],
+      "bbox_max": [
+        0.423,
+        0.48,
+        0.958
+      ],
+      "bbox_size": [
+        0.845,
+        1.017,
+        1.906
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/7c9d2c020b7f296f7f940d1275014ce11980bf81a0d3f629d2fa4fcee1ae31d8",
+      "label": "armored-personnel-carrier"
+    },
+    "models/vehicles/fighter_jet.glb": {
+      "bytes": 1573764,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19894,
+      "bbox_min": [
+        -0.81,
+        -0.282,
+        -0.953
+      ],
+      "bbox_max": [
+        0.793,
+        0.284,
+        0.944
+      ],
+      "bbox_size": [
+        1.602,
+        0.566,
+        1.897
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/de467885e3fe0aa6d8104ffaf3320e2b98f4e52384bda0920c424300a565399c",
+      "label": "modern-fighter-jet"
+    },
+    "models/vehicles/stealth_jet.glb": {
+      "bytes": 1235548,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19190,
+      "bbox_min": [
+        -0.949,
+        -0.25,
+        -0.905
+      ],
+      "bbox_max": [
+        0.947,
+        0.259,
+        0.897
+      ],
+      "bbox_size": [
+        1.896,
+        0.509,
+        1.802
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/0724d3cdefcfc97c3684dc0e549aee580a204f1054633ff777399eb6cf44ec0c",
+      "label": "stealth-fighter-jet"
+    },
+    "models/vehicles/airliner.glb": {
+      "bytes": 1905508,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19904,
+      "bbox_min": [
+        -0.888,
+        -0.345,
+        -0.951
+      ],
+      "bbox_max": [
+        0.889,
+        0.342,
+        0.947
+      ],
+      "bbox_size": [
+        1.777,
+        0.686,
+        1.898
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/2f90c9ea2438df6de3852745948e02bdd1d4df1a662cb8b12c14a043eb5fc2cc",
+      "label": "commercial-passenger-airliner"
+    },
+    "models/vehicles/prop_plane.glb": {
+      "bytes": 1832036,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19128,
+      "bbox_min": [
+        -0.946,
+        -0.362,
+        -0.867
+      ],
+      "bbox_max": [
+        0.946,
+        0.36,
+        0.865
+      ],
+      "bbox_size": [
+        1.892,
+        0.722,
+        1.732
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/53e3dbdf7212a7bf9792fd0818e8b16b24b025acd397dbb9070398b6def25991",
+      "label": "vintage-propeller-fighter-plane"
+    },
+    "models/vehicles/helicopter.glb": {
+      "bytes": 2044588,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19600,
+      "bbox_min": [
+        -0.934,
+        -0.567,
+        -0.946
+      ],
+      "bbox_max": [
+        0.94,
+        0.563,
+        0.952
+      ],
+      "bbox_size": [
+        1.874,
+        1.131,
+        1.898
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/d540d36d969713cfbfc93b22de1e4875ae8a220c0b328d7a08e710c9144a09d8",
+      "label": "attack-helicopter"
+    },
+    "models/vehicles/train_commuter.glb": {
+      "bytes": 1919096,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19902,
+      "bbox_min": [
+        -0.296,
+        -0.363,
+        -0.937
+      ],
+      "bbox_max": [
+        0.296,
+        0.368,
+        0.94
+      ],
+      "bbox_size": [
+        0.592,
+        0.732,
+        1.877
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/1f25f172bdc023ce6ef978576d72847c2c63fa7411f8bfdd6213dc99f47e26f8",
+      "label": "commuter-electric-train"
+    },
+    "models/vehicles/train_coach.glb": {
+      "bytes": 2381712,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19964,
+      "bbox_min": [
+        -0.162,
+        -0.252,
+        -0.957
+      ],
+      "bbox_max": [
+        0.162,
+        0.251,
+        0.956
+      ],
+      "bbox_size": [
+        0.324,
+        0.502,
+        1.913
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/dc9744a9650cedcfe519ac9e4f9b1edc4c33de2d72e685ce69ed3db2c8b30fdd",
+      "label": "modern-passenger-train-coach"
+    },
+    "models/vehicles/metro_car.glb": {
+      "bytes": 2104228,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19910,
+      "bbox_min": [
+        -0.298,
+        -0.377,
+        -0.953
+      ],
+      "bbox_max": [
+        0.299,
+        0.375,
+        0.946
+      ],
+      "bbox_size": [
+        0.597,
+        0.752,
+        1.899
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/055e9d37e96d7f5410ae0a74c018a764cf8819d9353d9cfca868f9fad9365622",
+      "label": "silver-subway-train-car"
+    },
+    "models/vehicles/wheel_sport.glb": {
+      "bytes": 1673036,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19878,
+      "bbox_min": [
+        -0.378,
+        -0.949,
+        -0.949
+      ],
+      "bbox_max": [
+        0.378,
+        0.951,
+        0.949
+      ],
+      "bbox_size": [
+        0.756,
+        1.9,
+        1.899
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/e88257df4cb42c0b89936d231901cea30dc96ed2a0485592639022c9d7390556",
+      "label": "car-wheel-and-tire"
+    },
+    "models/vehicles/wheel_offroad.glb": {
+      "bytes": 1675588,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19570,
+      "bbox_min": [
+        -0.368,
+        -0.953,
+        -0.949
+      ],
+      "bbox_max": [
+        0.367,
+        0.956,
+        0.95
+      ],
+      "bbox_size": [
+        0.734,
+        1.909,
+        1.899
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/1d22cf05ad21e307e599d5aa3d42cfa29ea6602db0f3c0d6c73e2f899142acef",
+      "label": "off-road-mud-tire"
+    },
+    "models/buildings/skyscraper_office.glb": {
+      "bytes": 3288940,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19700,
+      "bbox_min": [
+        -0.379,
+        -0.94,
+        -0.384
+      ],
+      "bbox_max": [
+        0.378,
+        0.957,
+        0.382
+      ],
+      "bbox_size": [
+        0.756,
+        1.898,
+        0.766
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/3813934feb63127fbfd85f8a1fa064a7411cea0307b5ded2b934db55f7f2dc6f",
+      "label": "modern-office-skyscraper"
+    },
+    "models/buildings/apartment_tower.glb": {
+      "bytes": 3795088,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19944,
+      "bbox_min": [
+        -0.414,
+        -0.95,
+        -0.328
+      ],
+      "bbox_max": [
+        0.414,
+        0.951,
+        0.331
+      ],
+      "bbox_size": [
+        0.828,
+        1.901,
+        0.659
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/7fb990653cda8d88b941cb30e03141b28e8fd1c90cceb10ab01399bfac90972a",
+      "label": "apartment-tower-block"
+    },
+    "models/buildings/cinema_neon.glb": {
+      "bytes": 1288648,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19994,
+      "bbox_min": [
+        -0.953,
+        -0.599,
+        -0.71
+      ],
+      "bbox_max": [
+        0.947,
+        0.588,
+        0.706
+      ],
+      "bbox_size": [
+        1.901,
+        1.187,
+        1.416
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/8fe9eb50da2cc96f2459ab2a5c23a5bc68e17faf0f6fcfbd88c4b866d8c07305",
+      "label": "modern-multiplex-cinema"
+    },
+    "models/buildings/strip_mall.glb": {
+      "bytes": 1921960,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19952,
+      "bbox_min": [
+        -0.937,
+        -0.248,
+        -0.615
+      ],
+      "bbox_max": [
+        0.935,
+        0.23,
+        0.611
+      ],
+      "bbox_size": [
+        1.872,
+        0.478,
+        1.227
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/ff5d6b77c15c1621f68a6b506c4954100bb26c74cbf91d0293083f7898d41cd0",
+      "label": "strip-mall"
+    },
+    "models/buildings/retail_shop.glb": {
+      "bytes": 1503576,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19936,
+      "bbox_min": [
+        -0.935,
+        -0.551,
+        -0.642
+      ],
+      "bbox_max": [
+        0.941,
+        0.558,
+        0.641
+      ],
+      "bbox_size": [
+        1.876,
+        1.108,
+        1.284
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/c0da32250aca12823141481c2b9d2122c0565b2b34206f823cc590568435c977",
+      "label": "small-retail-shop-building"
+    },
+    "models/buildings/car_dealership.glb": {
+      "bytes": 1338832,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19474,
+      "bbox_min": [
+        -0.947,
+        -0.334,
+        -0.939
+      ],
+      "bbox_max": [
+        0.947,
+        0.327,
+        0.94
+      ],
+      "bbox_size": [
+        1.894,
+        0.661,
+        1.88
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/006010616a753da774713f7eb674444193e9a8c7caa1f1e561b938ae40f63917",
+      "label": "car-dealership-showroom"
+    },
+    "models/buildings/repair_garage.glb": {
+      "bytes": 2239144,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19984,
+      "bbox_min": [
+        -0.95,
+        -0.603,
+        -0.77
+      ],
+      "bbox_max": [
+        0.953,
+        0.616,
+        0.767
+      ],
+      "bbox_size": [
+        1.904,
+        1.219,
+        1.536
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/b0d316b8c2d9a9226bf1d3d3785ab8fe96cc157164b98a2b3f0e09d6996bb0ed",
+      "label": "metal-prefab-garage"
+    },
+    "models/buildings/food_dhaba.glb": {
+      "bytes": 4364984,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19984,
+      "bbox_min": [
+        -0.944,
+        -0.492,
+        -0.666
+      ],
+      "bbox_max": [
+        0.938,
+        0.497,
+        0.693
+      ],
+      "bbox_size": [
+        1.882,
+        0.99,
+        1.359
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/7f471c7d7f475731e8ef06d3761abd5750e16d748f8e933d2c2a46b154d22157",
+      "label": "roadside-dhaba-restaurant"
+    },
+    "models/buildings/food_diner.glb": {
+      "bytes": 2215944,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19848,
+      "bbox_min": [
+        -0.948,
+        -0.862,
+        -0.804
+      ],
+      "bbox_max": [
+        0.945,
+        0.904,
+        0.799
+      ],
+      "bbox_size": [
+        1.894,
+        1.766,
+        1.603
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/649ed49f0be53c04f365e060cff2c69e2535489349735c96bb5c05b31774ed0a",
+      "label": "chinese-restaurant"
+    },
+    "models/buildings/police_station.glb": {
+      "bytes": 1686604,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 18390,
+      "bbox_min": [
+        -0.94,
+        -0.752,
+        -0.805
+      ],
+      "bbox_max": [
+        0.949,
+        0.742,
+        0.802
+      ],
+      "bbox_size": [
+        1.888,
+        1.494,
+        1.607
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/188fb13f24b429e00ed083c7f1a86969e9529ee20a4911de4e42afe0b5df0b9b",
+      "label": "modern-police-station"
+    },
+    "models/buildings/fire_station.glb": {
+      "bytes": 3481168,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19362,
+      "bbox_min": [
+        -0.634,
+        -0.954,
+        -0.378
+      ],
+      "bbox_max": [
+        0.635,
+        0.951,
+        0.376
+      ],
+      "bbox_size": [
+        1.268,
+        1.905,
+        0.754
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/72e6a428559b73109418bfdaac81ce0d1c578f06618f9f56a46f9074ac00410f",
+      "label": "brick-fire-station"
+    },
+    "models/buildings/hospital.glb": {
+      "bytes": 2323812,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19690,
+      "bbox_min": [
+        -0.951,
+        -0.829,
+        -0.712
+      ],
+      "bbox_max": [
+        0.953,
+        0.814,
+        0.705
+      ],
+      "bbox_size": [
+        1.904,
+        1.643,
+        1.417
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/7145cfefcea5448e0b982084d66776ac8f4704b14d091b013fff5e789a679ba0",
+      "label": "hospital-building"
+    },
+    "models/buildings/airport_terminal.glb": {
+      "bytes": 2450188,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 18626,
+      "bbox_min": [
+        -0.957,
+        -0.298,
+        -0.569
+      ],
+      "bbox_max": [
+        0.954,
+        0.304,
+        0.578
+      ],
+      "bbox_size": [
+        1.912,
+        0.602,
+        1.146
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/3ff748b22f7e8c63afecdd97421bcf81c8d9490cd3100fcbd8b06037a730db85",
+      "label": "airport-terminal-building"
+    },
+    "models/buildings/airport_tower.glb": {
+      "bytes": 2151756,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19166,
+      "bbox_min": [
+        -0.298,
+        -0.955,
+        -0.299
+      ],
+      "bbox_max": [
+        0.297,
+        0.889,
+        0.297
+      ],
+      "bbox_size": [
+        0.595,
+        1.844,
+        0.597
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/c9c9b1b9a43743bdd6a8a2b709f1251912cc5521fe824a6c489f9c107366b5d4",
+      "label": "airport-control-tower"
+    },
+    "models/buildings/aircraft_hangar.glb": {
+      "bytes": 2665696,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19970,
+      "bbox_min": [
+        -0.839,
+        -0.396,
+        -0.956
+      ],
+      "bbox_max": [
+        0.839,
+        0.397,
+        0.952
+      ],
+      "bbox_size": [
+        1.679,
+        0.793,
+        1.908
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/5d7d4c43737be0d0ca0b69c96d61e5c18edfcd457e83d5f9f2a71e4f7b3ef5dd",
+      "label": "aircraft-hangar"
+    },
+    "models/buildings/concrete_bunker.glb": {
+      "bytes": 1891692,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19706,
+      "bbox_min": [
+        -0.949,
+        -0.428,
+        -0.568
+      ],
+      "bbox_max": [
+        0.949,
+        0.432,
+        0.565
+      ],
+      "bbox_size": [
+        1.899,
+        0.86,
+        1.133
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/cfe3d65d5a5a354465a1fb96cc8fca4f2c008a036e20925bceef3990107fc758",
+      "label": "concrete-bunker"
+    },
+    "models/buildings/guard_house.glb": {
+      "bytes": 1441128,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19662,
+      "bbox_min": [
+        -0.951,
+        -0.654,
+        -0.723
+      ],
+      "bbox_max": [
+        0.955,
+        0.656,
+        0.73
+      ],
+      "bbox_size": [
+        1.905,
+        1.31,
+        1.454
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/14ef525bd10a2c0fd21222b72e69866b4d54e8494f3e7b782d12e9d65930f3d6",
+      "label": "security-guard-house"
+    },
+    "models/buildings/gas_station.glb": {
+      "bytes": 1971992,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19902,
+      "bbox_min": [
+        -0.962,
+        -0.331,
+        -0.836
+      ],
+      "bbox_max": [
+        0.962,
+        0.341,
+        0.835
+      ],
+      "bbox_size": [
+        1.925,
+        0.672,
+        1.672
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/b038f6909c7d0a9c761937167ff3cd48758f686fc6b5ae8f3b20be8856f6ca85",
+      "label": "modern-gas-station"
+    },
+    "models/buildings/subway_entrance.glb": {
+      "bytes": 2840224,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19866,
+      "bbox_min": [
+        -0.947,
+        -0.862,
+        -0.7
+      ],
+      "bbox_max": [
+        0.949,
+        0.871,
+        0.696
+      ],
+      "bbox_size": [
+        1.896,
+        1.734,
+        1.396
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/81b9e33ce2f2e64d03549e80b521507f334db5546612ad94fbd864f0a930db0f",
+      "label": "subway-station-entrance"
+    },
+    "models/buildings/bridge_viaduct.glb": {
+      "bytes": 3668264,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19998,
+      "bbox_min": [
+        -0.95,
+        -0.315,
+        -0.935
+      ],
+      "bbox_max": [
+        0.95,
+        0.314,
+        0.937
+      ],
+      "bbox_size": [
+        1.899,
+        0.63,
+        1.872
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/ec6b0a93940e659d48faa731faf9fbee1ae5800adaf99d7837fb185d33e78fd6",
+      "label": "stone-railway-viaduct"
+    },
+    "models/buildings/bridge_arch.glb": {
+      "bytes": 3180444,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19896,
+      "bbox_min": [
+        -0.947,
+        -0.524,
+        -0.907
+      ],
+      "bbox_max": [
+        0.95,
+        0.524,
+        0.904
+      ],
+      "bbox_size": [
+        1.898,
+        1.047,
+        1.811
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/8b3197fc6897908aedd9f456173991409d776abb6b06cb4a6cf5eb196597288c",
+      "label": "charles-bridge"
+    },
+    "models/nature/palm_coconut.glb": {
+      "bytes": 4203976,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19606,
+      "bbox_min": [
+        -0.593,
+        -0.951,
+        -0.566
+      ],
+      "bbox_max": [
+        0.589,
+        0.893,
+        0.561
+      ],
+      "bbox_size": [
+        1.183,
+        1.844,
+        1.127
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/674232dc7087f438ef178c8493169d4ea69ca17039e5a5aa2f5555c3e1d76ddd",
+      "label": "tropical-coconut-palm"
+    },
+    "models/nature/palm_date.glb": {
+      "bytes": 3662212,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19602,
+      "bbox_min": [
+        -0.624,
+        -0.948,
+        -0.598
+      ],
+      "bbox_max": [
+        0.624,
+        0.933,
+        0.602
+      ],
+      "bbox_size": [
+        1.248,
+        1.881,
+        1.2
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/8e1a5dc9fb724340b2c743a7c6e1948060a0244a32d13aa3021a7acf5ddd5f77",
+      "label": "date-palm-tree"
+    },
+    "models/nature/pine_tall.glb": {
+      "bytes": 2494876,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19762,
+      "bbox_min": [
+        -0.439,
+        -0.947,
+        -0.438
+      ],
+      "bbox_max": [
+        0.436,
+        0.946,
+        0.433
+      ],
+      "bbox_size": [
+        0.875,
+        1.894,
+        0.871
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/fa73288cdccdfad37c7c68219f98b08beaeb90e514d3943b1e83625f297c0c7a",
+      "label": "tall-green-pine-tree"
+    },
+    "models/nature/oak_snow.glb": {
+      "bytes": 4473960,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19920,
+      "bbox_min": [
+        -0.883,
+        -0.664,
+        -0.901
+      ],
+      "bbox_max": [
+        0.885,
+        0.606,
+        0.911
+      ],
+      "bbox_size": [
+        1.768,
+        1.27,
+        1.812
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/43acb8386ea7823dc7c6a50b7678ffbf638be7762f1fda402cc10e153c183555",
+      "label": "snowy-winter-oak-tree"
+    },
+    "models/nature/cactus_saguaro.glb": {
+      "bytes": 1759476,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19490,
+      "bbox_min": [
+        -0.301,
+        -0.954,
+        -0.352
+      ],
+      "bbox_max": [
+        0.302,
+        0.954,
+        0.35
+      ],
+      "bbox_size": [
+        0.603,
+        1.907,
+        0.701
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/9897506c0e7047107f8884f97c63d37d1c5b833c7461eeaa8cf7a92103e34a41",
+      "label": "saguaro-cactus"
+    },
+    "models/nature/rock_boulder.glb": {
+      "bytes": 1441792,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19924,
+      "bbox_min": [
+        -0.95,
+        -0.793,
+        -0.908
+      ],
+      "bbox_max": [
+        0.947,
+        0.799,
+        0.915
+      ],
+      "bbox_size": [
+        1.897,
+        1.592,
+        1.824
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/676a0241df5f6226abb32e8eb53682e6c5a960fd851c208535b413e5bd953241",
+      "label": "limestone-boulder"
+    },
+    "models/nature/desert_spire.glb": {
+      "bytes": 1969188,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19804,
+      "bbox_min": [
+        -0.816,
+        -0.949,
+        -0.817
+      ],
+      "bbox_max": [
+        0.818,
+        0.958,
+        0.818
+      ],
+      "bbox_size": [
+        1.633,
+        1.907,
+        1.635
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/851b51861f99b96efb9df052f327315e8544e8ad3f2bb92ded926e86a368c2a5",
+      "label": "desert-rock-spire"
+    },
+    "models/props/street_lamp.glb": {
+      "bytes": 1402272,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19954,
+      "bbox_min": [
+        -0.527,
+        -0.948,
+        -0.104
+      ],
+      "bbox_max": [
+        0.528,
+        0.947,
+        0.105
+      ],
+      "bbox_size": [
+        1.055,
+        1.895,
+        0.21
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/b6020ec5bb6423fbd2a24bb745bedcfca675434206800f81020baad36ed54184",
+      "label": "double-arm-street-lamp"
+    },
+    "models/props/billboard.glb": {
+      "bytes": 3181544,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19992,
+      "bbox_min": [
+        -0.714,
+        -0.942,
+        -0.177
+      ],
+      "bbox_max": [
+        0.717,
+        0.951,
+        0.167
+      ],
+      "bbox_size": [
+        1.431,
+        1.894,
+        0.344
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/406b636e3a6b5717e05890f84c2ee3ac5ea0adbac93f15b2acbcf36d0bff5a47",
+      "label": "blank-roadside-billboard"
+    },
+    "models/props/barricade.glb": {
+      "bytes": 2755332,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19804,
+      "bbox_min": [
+        -0.95,
+        -0.872,
+        -0.522
+      ],
+      "bbox_max": [
+        0.951,
+        0.873,
+        0.521
+      ],
+      "bbox_size": [
+        1.9,
+        1.745,
+        1.043
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/462012ffcc395522e5594303f3d57f516dda5b9ae6366505e0005f82fea39f42",
+      "label": "wooden-sawhorse-barricade"
+    },
+    "models/props/bench.glb": {
+      "bytes": 1909732,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19764,
+      "bbox_min": [
+        -0.951,
+        -0.625,
+        -0.512
+      ],
+      "bbox_max": [
+        0.951,
+        0.619,
+        0.502
+      ],
+      "bbox_size": [
+        1.902,
+        1.244,
+        1.014
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/66e577eec77b4728d9ff2c4541b14851ace4871dcd577c421290a394c1372821",
+      "label": "wooden-park-bench"
+    },
+    "models/props/cargo_crate.glb": {
+      "bytes": 2141308,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19016,
+      "bbox_min": [
+        -0.956,
+        -0.61,
+        -0.546
+      ],
+      "bbox_max": [
+        0.954,
+        0.606,
+        0.546
+      ],
+      "bbox_size": [
+        1.91,
+        1.215,
+        1.091
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/73097f93304f2a52aa08c81cead739ad58f9c63bf181d4fa994f280dcc753ee0",
+      "label": "sci-fi-cargo-crate"
+    },
+    "models/props/fuel_barrel.glb": {
+      "bytes": 2087384,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 19204,
+      "bbox_min": [
+        -0.583,
+        -0.95,
+        -0.586
+      ],
+      "bbox_max": [
+        0.582,
+        0.954,
+        0.59
+      ],
+      "bbox_size": [
+        1.165,
+        1.904,
+        1.176
+      ],
+      "materials": 1,
+      "textures": 3,
+      "source": "https://cdn.mint.gg/owned-artifacts/c81dc1fa1e4a33321846443a25ef290603b30b6c3edce368aa6e65598efe7554",
+      "label": "sci-fi-fuel-barrel"
+    },
+    "models/weapons/usp_pistol.glb": {
+      "bytes": 77812,
+      "version": 2,
+      "meshes": 4,
+      "nodes": 5,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1442,
+      "bbox_min": [
+        -0.34,
+        -0.426,
+        -0.164
+      ],
+      "bbox_max": [
+        1.505,
+        0.867,
+        0.164
+      ],
+      "bbox_size": [
+        1.845,
+        1.293,
+        0.329
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/q-guns50-pistol-3.glb",
+      "label": "usp_pistol"
+    },
+    "models/weapons/ak47_rifle.glb": {
+      "bytes": 69492,
+      "version": 2,
+      "meshes": 4,
+      "nodes": 5,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1256,
+      "bbox_min": [
+        -0.188,
+        -0.438,
+        -0.098
+      ],
+      "bbox_max": [
+        2.917,
+        0.822,
+        0.098
+      ],
+      "bbox_size": [
+        3.105,
+        1.26,
+        0.196
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/q-guns50-assaultrifle-1.glb",
+      "label": "ak47_rifle"
+    },
+    "models/weapons/shotgun.glb": {
+      "bytes": 67768,
+      "version": 2,
+      "meshes": 4,
+      "nodes": 5,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1270,
+      "bbox_min": [
+        -1.414,
+        -0.524,
+        -0.123
+      ],
+      "bbox_max": [
+        3.801,
+        0.419,
+        0.123
+      ],
+      "bbox_size": [
+        5.215,
+        0.943,
+        0.247
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/q-guns50-shotgun-1.glb",
+      "label": "shotgun"
+    },
+    "models/weapons/sniper_rifle.glb": {
+      "bytes": 99664,
+      "version": 2,
+      "meshes": 5,
+      "nodes": 6,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1732,
+      "bbox_min": [
+        -1.874,
+        -0.764,
+        -0.18
+      ],
+      "bbox_max": [
+        5.539,
+        0.743,
+        0.304
+      ],
+      "bbox_size": [
+        7.414,
+        1.507,
+        0.485
+      ],
+      "materials": 5,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/q-guns50-sniperrifle-2.glb",
+      "label": "sniper_rifle"
+    },
+    "models/weapons/smg.glb": {
+      "bytes": 62980,
+      "version": 2,
+      "meshes": 4,
+      "nodes": 5,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1164,
+      "bbox_min": [
+        -0.5,
+        -0.751,
+        -0.159
+      ],
+      "bbox_max": [
+        2.271,
+        0.958,
+        0.159
+      ],
+      "bbox_size": [
+        2.771,
+        1.709,
+        0.319
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/q-guns50-submachinegun-1.glb",
+      "label": "smg"
+    },
+    "models/weapons/grenade.glb": {
+      "bytes": 42420,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 3,
+      "skins": 0,
+      "animations": [],
+      "triangles": 548,
+      "bbox_min": [
+        -0.008,
+        -0.181,
+        -0.21
+      ],
+      "bbox_max": [
+        0.09,
+        0.08,
+        0.009
+      ],
+      "bbox_size": [
+        0.098,
+        0.261,
+        0.219
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/k-weapon-grenade.glb",
+      "label": "grenade"
+    },
+    "models/weapons/flamethrower.glb": {
+      "bytes": 52320,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 4,
+      "skins": 0,
+      "animations": [],
+      "triangles": 770,
+      "bbox_min": [
+        -0.0,
+        0,
+        -1.518
+      ],
+      "bbox_max": [
+        0.508,
+        0.54,
+        0.02
+      ],
+      "bbox_size": [
+        0.508,
+        0.54,
+        1.538
+      ],
+      "materials": 5,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/k-weapon-flamethrower-long.glb",
+      "label": "flamethrower"
+    },
+    "models/weapons/minigun.glb": {
+      "bytes": 32696,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 3,
+      "skins": 0,
+      "animations": [],
+      "triangles": 486,
+      "bbox_min": [
+        -0.075,
+        0,
+        -0.78
+      ],
+      "bbox_max": [
+        0.14,
+        0.69,
+        0.78
+      ],
+      "bbox_size": [
+        0.215,
+        0.69,
+        1.56
+      ],
+      "materials": 4,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/k-weapon-machinegun.glb",
+      "label": "minigun"
+    },
+    "models/weapons/rpg_launcher.glb": {
+      "bytes": 72284,
+      "version": 2,
+      "meshes": 3,
+      "nodes": 5,
+      "skins": 0,
+      "animations": [],
+      "triangles": 1049,
+      "bbox_min": [
+        -0.099,
+        -0.8,
+        -0.41
+      ],
+      "bbox_max": [
+        0.652,
+        1.05,
+        0.56
+      ],
+      "bbox_size": [
+        0.752,
+        1.85,
+        0.97
+      ],
+      "materials": 8,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/weapons/k-weapon-rocketlaunchermodern.glb",
+      "label": "rpg_launcher"
+    },
+    "models/props/rail_track.glb": {
+      "bytes": 13228,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 1,
+      "skins": 0,
+      "animations": [],
+      "triangles": 124,
+      "bbox_min": [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      "bbox_max": [
+        0.5,
+        0.15,
+        0.5
+      ],
+      "bbox_size": [
+        1.0,
+        0.15,
+        1.0
+      ],
+      "materials": 1,
+      "textures": 1,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/vehicles/k-train-track-detailed.glb",
+      "label": "rail_track"
+    },
+    "models/characters/q_soldier.glb": {
+      "bytes": 1396864,
+      "version": 2,
+      "meshes": 18,
+      "nodes": 62,
+      "skins": 1,
+      "animations": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Shoot",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Shoot",
+        "Walk",
+        "Walk_Shoot",
+        "Wave",
+        "Yes"
+      ],
+      "triangles": 20725,
+      "bbox_min": [
+        -2.52,
+        -1.66,
+        -1.136
+      ],
+      "bbox_max": [
+        7.425,
+        6.672,
+        1.132
+      ],
+      "bbox_size": [
+        9.945,
+        8.332,
+        2.269
+      ],
+      "materials": 11,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-character-soldier.glb",
+      "label": "q_soldier"
+    },
+    "models/characters/q_enemy.glb": {
+      "bytes": 1346008,
+      "version": 2,
+      "meshes": 16,
+      "nodes": 60,
+      "skins": 1,
+      "animations": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Shoot",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Shoot",
+        "Walk",
+        "Walk_Shoot",
+        "Wave",
+        "Yes"
+      ],
+      "triangles": 19491,
+      "bbox_min": [
+        -2.52,
+        -1.66,
+        -1.136
+      ],
+      "bbox_max": [
+        7.425,
+        6.672,
+        1.132
+      ],
+      "bbox_size": [
+        9.945,
+        8.332,
+        2.269
+      ],
+      "materials": 10,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-character-enemy.glb",
+      "label": "q_enemy"
+    },
+    "models/characters/q_hazmat.glb": {
+      "bytes": 1385752,
+      "version": 2,
+      "meshes": 16,
+      "nodes": 60,
+      "skins": 1,
+      "animations": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Shoot",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Shoot",
+        "Walk",
+        "Walk_Shoot",
+        "Wave",
+        "Yes"
+      ],
+      "triangles": 20359,
+      "bbox_min": [
+        -2.52,
+        -1.66,
+        -1.136
+      ],
+      "bbox_max": [
+        7.425,
+        6.672,
+        1.132
+      ],
+      "bbox_size": [
+        9.945,
+        8.332,
+        2.269
+      ],
+      "materials": 9,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-character-hazmat.glb",
+      "label": "q_hazmat"
+    },
+    "models/characters/q_casual_f.glb": {
+      "bytes": 1187024,
+      "version": 2,
+      "meshes": 6,
+      "nodes": 32,
+      "skins": 6,
+      "animations": [
+        "Death",
+        "Idle",
+        "Jump",
+        "Punch",
+        "RecieveHit",
+        "Roll",
+        "Run",
+        "Victory",
+        "Walk"
+      ],
+      "triangles": 6624,
+      "bbox_min": [
+        -1.62,
+        -0.019,
+        -0.762
+      ],
+      "bbox_max": [
+        1.62,
+        3.186,
+        0.767
+      ],
+      "bbox_size": [
+        3.24,
+        3.204,
+        1.529
+      ],
+      "materials": 6,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-runner-casual-female.glb",
+      "label": "q_casual_f"
+    },
+    "models/characters/q_casual_m.glb": {
+      "bytes": 1179188,
+      "version": 2,
+      "meshes": 6,
+      "nodes": 32,
+      "skins": 6,
+      "animations": [
+        "Death",
+        "Idle",
+        "Jump",
+        "Punch",
+        "RecieveHit",
+        "Roll",
+        "Run",
+        "Victory",
+        "Walk"
+      ],
+      "triangles": 6492,
+      "bbox_min": [
+        -1.62,
+        -0.019,
+        -0.606
+      ],
+      "bbox_max": [
+        1.62,
+        3.307,
+        0.718
+      ],
+      "bbox_size": [
+        3.24,
+        3.325,
+        1.325
+      ],
+      "materials": 6,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-runner-casual-male.glb",
+      "label": "q_casual_m"
+    },
+    "models/characters/q_worker.glb": {
+      "bytes": 821136,
+      "version": 2,
+      "meshes": 6,
+      "nodes": 32,
+      "skins": 6,
+      "animations": [
+        "Death",
+        "Idle",
+        "Punch",
+        "RecieveHit",
+        "Run",
+        "Shoot_OneHanded",
+        "Victory"
+      ],
+      "triangles": 2524,
+      "bbox_min": [
+        -1.62,
+        -0.019,
+        -0.559
+      ],
+      "bbox_max": [
+        1.62,
+        3.317,
+        0.722
+      ],
+      "bbox_size": [
+        3.24,
+        3.336,
+        1.281
+      ],
+      "materials": 6,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/characters/q-toonshooter-u-worker-male.glb",
+      "label": "q_worker"
+    },
+    "models/characters/rig/Body.glb": {
+      "bytes": 206348,
+      "version": 2,
+      "meshes": 18,
+      "nodes": 42,
+      "skins": 1,
+      "animations": [],
+      "triangles": 6648,
+      "bbox_min": [
+        -0.944,
+        -0.005,
+        -0.47
+      ],
+      "bbox_max": [
+        0.944,
+        2.15,
+        0.542
+      ],
+      "bbox_size": [
+        1.887,
+        2.155,
+        1.012
+      ],
+      "materials": 5,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/body/Body.glb",
+      "label": "Body"
+    },
+    "models/characters/rig/parts/hair_short.glb": {
+      "bytes": 55244,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1660,
+      "bbox_min": [
+        -0.583,
+        1.46,
+        -0.54
+      ],
+      "bbox_max": [
+        0.583,
+        2.3,
+        0.5
+      ],
+      "bbox_size": [
+        1.167,
+        0.84,
+        1.04
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_short.glb",
+      "label": "hair_short"
+    },
+    "models/characters/rig/parts/hair_tousled.glb": {
+      "bytes": 69688,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 2160,
+      "bbox_min": [
+        -0.583,
+        1.46,
+        -0.54
+      ],
+      "bbox_max": [
+        0.583,
+        2.492,
+        0.5
+      ],
+      "bbox_size": [
+        1.167,
+        1.032,
+        1.04
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_tousled.glb",
+      "label": "hair_tousled"
+    },
+    "models/characters/rig/parts/hair_long.glb": {
+      "bytes": 76008,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 2392,
+      "bbox_min": [
+        -0.6,
+        0.7,
+        -0.557
+      ],
+      "bbox_max": [
+        0.6,
+        2.3,
+        0.5
+      ],
+      "bbox_size": [
+        1.2,
+        1.6,
+        1.058
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_long.glb",
+      "label": "hair_long"
+    },
+    "models/characters/rig/parts/hair_bun.glb": {
+      "bytes": 61604,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1884,
+      "bbox_min": [
+        -0.583,
+        1.46,
+        -0.54
+      ],
+      "bbox_max": [
+        0.583,
+        2.56,
+        0.5
+      ],
+      "bbox_size": [
+        1.167,
+        1.1,
+        1.04
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_bun.glb",
+      "label": "hair_bun"
+    },
+    "models/characters/rig/parts/hair_ponytail.glb": {
+      "bytes": 63260,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1940,
+      "bbox_min": [
+        -0.583,
+        1.351,
+        -0.727
+      ],
+      "bbox_max": [
+        0.583,
+        2.3,
+        0.5
+      ],
+      "bbox_size": [
+        1.167,
+        0.949,
+        1.227
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_ponytail.glb",
+      "label": "hair_ponytail"
+    },
+    "models/characters/rig/parts/hair_balding.glb": {
+      "bytes": 43464,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1230,
+      "bbox_min": [
+        -0.583,
+        1.46,
+        -0.54
+      ],
+      "bbox_max": [
+        0.583,
+        2.18,
+        0.178
+      ],
+      "bbox_size": [
+        1.167,
+        0.72,
+        0.718
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hair_balding.glb",
+      "label": "hair_balding"
+    },
+    "models/characters/rig/parts/beard_short.glb": {
+      "bytes": 22896,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 500,
+      "bbox_min": [
+        -0.398,
+        1.11,
+        -0.099
+      ],
+      "bbox_max": [
+        0.398,
+        1.52,
+        0.516
+      ],
+      "bbox_size": [
+        0.796,
+        0.41,
+        0.615
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/beard_short.glb",
+      "label": "beard_short"
+    },
+    "models/characters/rig/parts/beard_long.glb": {
+      "bytes": 32840,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 852,
+      "bbox_min": [
+        -0.398,
+        0.58,
+        -0.099
+      ],
+      "bbox_max": [
+        0.398,
+        1.52,
+        0.516
+      ],
+      "bbox_size": [
+        0.796,
+        0.94,
+        0.615
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/beard_long.glb",
+      "label": "beard_long"
+    },
+    "models/characters/rig/parts/top_tee.glb": {
+      "bytes": 56264,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1552,
+      "bbox_min": [
+        -0.454,
+        0.58,
+        -0.3
+      ],
+      "bbox_max": [
+        0.454,
+        1.285,
+        0.3
+      ],
+      "bbox_size": [
+        0.908,
+        0.705,
+        0.6
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/top_tee.glb",
+      "label": "top_tee"
+    },
+    "models/characters/rig/parts/top_long.glb": {
+      "bytes": 61572,
+      "version": 2,
+      "meshes": 3,
+      "nodes": 27,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1664,
+      "bbox_min": [
+        -0.743,
+        0.58,
+        -0.3
+      ],
+      "bbox_max": [
+        0.743,
+        1.285,
+        0.3
+      ],
+      "bbox_size": [
+        1.486,
+        0.705,
+        0.6
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/top_long.glb",
+      "label": "top_long"
+    },
+    "models/characters/rig/parts/top_tunic.glb": {
+      "bytes": 68852,
+      "version": 2,
+      "meshes": 4,
+      "nodes": 28,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1808,
+      "bbox_min": [
+        -0.743,
+        0.27,
+        -0.45
+      ],
+      "bbox_max": [
+        0.743,
+        1.285,
+        0.45
+      ],
+      "bbox_size": [
+        1.486,
+        1.015,
+        0.9
+      ],
+      "materials": 3,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/top_tunic.glb",
+      "label": "top_tunic"
+    },
+    "models/characters/rig/parts/bottom_trousers.glb": {
+      "bytes": 43368,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1044,
+      "bbox_min": [
+        -0.365,
+        0.092,
+        -0.335
+      ],
+      "bbox_max": [
+        0.365,
+        0.66,
+        0.335
+      ],
+      "bbox_size": [
+        0.73,
+        0.568,
+        0.67
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/bottom_trousers.glb",
+      "label": "bottom_trousers"
+    },
+    "models/characters/rig/parts/bottom_shorts.glb": {
+      "bytes": 39000,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 932,
+      "bbox_min": [
+        -0.365,
+        0.34,
+        -0.335
+      ],
+      "bbox_max": [
+        0.365,
+        0.66,
+        0.335
+      ],
+      "bbox_size": [
+        0.73,
+        0.32,
+        0.67
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/bottom_shorts.glb",
+      "label": "bottom_shorts"
+    },
+    "models/characters/rig/parts/boots_tall.glb": {
+      "bytes": 32932,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 744,
+      "bbox_min": [
+        -0.327,
+        -0.03,
+        -0.185
+      ],
+      "bbox_max": [
+        0.327,
+        0.275,
+        0.335
+      ],
+      "bbox_size": [
+        0.654,
+        0.305,
+        0.52
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/boots_tall.glb",
+      "label": "boots_tall"
+    },
+    "models/characters/rig/parts/boots_low.glb": {
+      "bytes": 27436,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 632,
+      "bbox_min": [
+        -0.308,
+        -0.027,
+        -0.182
+      ],
+      "bbox_max": [
+        0.308,
+        0.167,
+        0.332
+      ],
+      "bbox_size": [
+        0.616,
+        0.194,
+        0.514
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/boots_low.glb",
+      "label": "boots_low"
+    },
+    "models/characters/rig/parts/hat_straw.glb": {
+      "bytes": 38428,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 970,
+      "bbox_min": [
+        -1,
+        1.935,
+        -0.96
+      ],
+      "bbox_max": [
+        1,
+        2.48,
+        0.96
+      ],
+      "bbox_size": [
+        2,
+        0.545,
+        1.92
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hat_straw.glb",
+      "label": "hat_straw"
+    },
+    "models/characters/rig/parts/hat_cap.glb": {
+      "bytes": 28128,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 684,
+      "bbox_min": [
+        -0.58,
+        1.942,
+        -0.55
+      ],
+      "bbox_max": [
+        0.58,
+        2.37,
+        0.793
+      ],
+      "bbox_size": [
+        1.16,
+        0.428,
+        1.343
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hat_cap.glb",
+      "label": "hat_cap"
+    },
+    "models/characters/rig/parts/hat_beanie.glb": {
+      "bytes": 32004,
+      "version": 2,
+      "meshes": 2,
+      "nodes": 26,
+      "skins": 1,
+      "animations": [],
+      "triangles": 744,
+      "bbox_min": [
+        -0.57,
+        1.9,
+        -0.575
+      ],
+      "bbox_max": [
+        0.57,
+        2.58,
+        0.575
+      ],
+      "bbox_size": [
+        1.14,
+        0.68,
+        1.15
+      ],
+      "materials": 2,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/hat_beanie.glb",
+      "label": "hat_beanie"
+    },
+    "models/characters/rig/parts/back_pack.glb": {
+      "bytes": 37404,
+      "version": 2,
+      "meshes": 1,
+      "nodes": 25,
+      "skins": 1,
+      "animations": [],
+      "triangles": 1024,
+      "bbox_min": [
+        -0.25,
+        0.63,
+        -0.504
+      ],
+      "bbox_max": [
+        0.25,
+        1.31,
+        0.297
+      ],
+      "bbox_size": [
+        0.5,
+        0.68,
+        0.801
+      ],
+      "materials": 1,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/ours/parts/back_pack.glb",
+      "label": "back_pack"
+    },
+    "models/characters/anims/Rig_Medium_General.glb": {
+      "bytes": 400960,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Death_A",
+        "Death_A_Pose",
+        "Death_B",
+        "Death_B_Pose",
+        "Hit_A",
+        "Hit_B",
+        "Idle_A",
+        "Idle_B",
+        "Interact",
+        "PickUp",
+        "Spawn_Air",
+        "Spawn_Ground",
+        "T-Pose",
+        "Throw",
+        "Use_Item"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_General.glb",
+      "label": "Rig_Medium_General"
+    },
+    "models/characters/anims/Rig_Medium_MovementBasic.glb": {
+      "bytes": 253320,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Jump_Full_Long",
+        "Jump_Full_Short",
+        "Jump_Idle",
+        "Jump_Land",
+        "Jump_Start",
+        "Running_A",
+        "Running_B",
+        "T-Pose",
+        "Walking_A",
+        "Walking_B",
+        "Walking_C"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_MovementBasic.glb",
+      "label": "Rig_Medium_MovementBasic"
+    },
+    "models/characters/anims/Rig_Medium_MovementAdvanced.glb": {
+      "bytes": 287088,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Crawling",
+        "Crouching",
+        "Dodge_Backward",
+        "Dodge_Forward",
+        "Dodge_Left",
+        "Dodge_Right",
+        "Running_HoldingBow",
+        "Running_HoldingRifle",
+        "Running_Strafe_Left",
+        "Running_Strafe_Right",
+        "Sneaking",
+        "T-Pose",
+        "Walking_Backwards"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_MovementAdvanced.glb",
+      "label": "Rig_Medium_MovementAdvanced"
+    },
+    "models/characters/anims/Rig_Medium_CombatMelee.glb": {
+      "bytes": 550132,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Melee_1H_Attack_Chop",
+        "Melee_1H_Attack_Jump_Chop",
+        "Melee_1H_Attack_Slice_Diagonal",
+        "Melee_1H_Attack_Slice_Horizontal",
+        "Melee_1H_Attack_Stab",
+        "Melee_2H_Attack_Chop",
+        "Melee_2H_Attack_Slice",
+        "Melee_2H_Attack_Spin",
+        "Melee_2H_Attack_Spinning",
+        "Melee_2H_Attack_Stab",
+        "Melee_2H_Idle",
+        "Melee_Block",
+        "Melee_Block_Attack",
+        "Melee_Block_Hit",
+        "Melee_Blocking",
+        "Melee_Dualwield_Attack_Chop",
+        "Melee_Dualwield_Attack_Slice",
+        "Melee_Dualwield_Attack_Stab",
+        "Melee_Unarmed_Attack_Kick",
+        "Melee_Unarmed_Attack_Punch_A",
+        "Melee_Unarmed_Idle",
+        "T-Pose"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_CombatMelee.glb",
+      "label": "Rig_Medium_CombatMelee"
+    },
+    "models/characters/anims/Rig_Medium_CombatRanged.glb": {
+      "bytes": 554624,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Ranged_1H_Aiming",
+        "Ranged_1H_Reload",
+        "Ranged_1H_Shoot",
+        "Ranged_1H_Shooting",
+        "Ranged_2H_Aiming",
+        "Ranged_2H_Reload",
+        "Ranged_2H_Shoot",
+        "Ranged_2H_Shooting",
+        "Ranged_Bow_Aiming_Idle",
+        "Ranged_Bow_Draw",
+        "Ranged_Bow_Draw_Up",
+        "Ranged_Bow_Idle",
+        "Ranged_Bow_Release",
+        "Ranged_Bow_Release_Up",
+        "Ranged_Magic_Raise",
+        "Ranged_Magic_Shoot",
+        "Ranged_Magic_Spellcasting",
+        "Ranged_Magic_Spellcasting_Long",
+        "Ranged_Magic_Summon",
+        "T-Pose"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_CombatRanged.glb",
+      "label": "Rig_Medium_CombatRanged"
+    },
+    "models/characters/anims/Rig_Medium_Simulation.glb": {
+      "bytes": 415024,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "Cheering",
+        "Lie_Down",
+        "Lie_Idle",
+        "Lie_StandUp",
+        "Push_Ups",
+        "Sit_Chair_Down",
+        "Sit_Chair_Idle",
+        "Sit_Chair_StandUp",
+        "Sit_Floor_Down",
+        "Sit_Floor_Idle",
+        "Sit_Floor_StandUp",
+        "Sit_Ups",
+        "T-Pose",
+        "Waving"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_Simulation.glb",
+      "label": "Rig_Medium_Simulation"
+    },
+    "models/characters/anims/Rig_Medium_Special.glb": {
+      "bytes": 486448,
+      "version": 2,
+      "meshes": 0,
+      "nodes": 24,
+      "skins": 1,
+      "animations": [
+        "EXPERIMENTAL_Medium_Transform",
+        "Skeletons_Awaken_Floor",
+        "Skeletons_Awaken_Floor_Long",
+        "Skeletons_Awaken_Standing",
+        "Skeletons_Death",
+        "Skeletons_Death_Pose",
+        "Skeletons_Death_Resurrect",
+        "Skeletons_Idle",
+        "Skeletons_Inactive_Floor_Pose",
+        "Skeletons_Inactive_Standing_Pose",
+        "Skeletons_Spawn_Ground",
+        "Skeletons_Taunt",
+        "Skeletons_Taunt_Longer",
+        "Skeletons_Walking",
+        "T-Pose"
+      ],
+      "triangles": 0,
+      "bbox_min": [
+        0,
+        0,
+        0
+      ],
+      "bbox_max": [
+        0,
+        0,
+        0
+      ],
+      "bbox_size": [
+        0,
+        0,
+        0
+      ],
+      "materials": 0,
+      "textures": 0,
+      "source": "https://raw.githubusercontent.com/NoLimitNexus/game-models/main/library/animations/Rig_Medium_Special.glb",
+      "label": "Rig_Medium_Special"
+    }
+  },
+  "textures": {
+    "asphalt": {
+      "albedo": "res://assets/textures/asphalt_albedo.jpg",
+      "normal": "res://assets/textures/asphalt_normal.jpg",
+      "roughness": "res://assets/textures/asphalt_roughness.jpg"
+    },
+    "sand": {
+      "albedo": "res://assets/textures/sand_albedo.jpg",
+      "normal": "res://assets/textures/sand_normal.jpg",
+      "roughness": "res://assets/textures/sand_roughness.jpg"
+    },
+    "snow": {
+      "albedo": "res://assets/textures/snow_albedo.jpg",
+      "normal": "res://assets/textures/snow_normal.jpg",
+      "roughness": "res://assets/textures/snow_roughness.jpg"
+    },
+    "grass_tropical": {
+      "albedo": "res://assets/textures/grass_tropical_albedo.jpg",
+      "normal": "res://assets/textures/grass_tropical_normal.jpg",
+      "roughness": "res://assets/textures/grass_tropical_roughness.jpg"
+    },
+    "rock_mountain": {
+      "albedo": "res://assets/textures/rock_mountain_albedo.jpg",
+      "normal": "res://assets/textures/rock_mountain_normal.jpg",
+      "roughness": "res://assets/textures/rock_mountain_roughness.jpg"
+    },
+    "concrete": {
+      "albedo": "res://assets/textures/concrete_albedo.jpg",
+      "normal": "res://assets/textures/concrete_normal.jpg",
+      "roughness": "res://assets/textures/concrete_roughness.jpg"
+    },
+    "brick_city": {
+      "albedo": "res://assets/textures/brick_city_albedo.jpg",
+      "normal": "res://assets/textures/brick_city_normal.jpg",
+      "roughness": "res://assets/textures/brick_city_roughness.jpg"
+    },
+    "ice": {
+      "albedo": "res://assets/textures/ice_albedo.jpg",
+      "normal": "res://assets/textures/ice_normal.jpg",
+      "roughness": "res://assets/textures/ice_roughness.jpg"
+    }
+  },
+  "missing": []
+}

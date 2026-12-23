@@ -1,0 +1,53 @@
+; Engine configuration file.
+; Vice Apex — 3D Open-World Action Game (Godot 4.8 Mobile/Vulkan)
+
+config_version=5
+
+[application]
+
+config/name="Vice Apex"
+config/description="4km x 4km Multi-Biome Open-World Action Game with Dual-Language English & Hindi Voiceovers"
+config/version="1.0.0"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.8", "Mobile")
+boot_splash/bg_color=Color(0.05, 0.03, 0.1, 1)
+boot_splash/show_image=false
+config/icon="res://assets/icon.png"
+
+[autoload]
+
+WorldMath="*res://scripts/autoload/WorldMath.gd"
+GameState="*res://scripts/autoload/GameState.gd"
+AssetDB="*res://scripts/autoload/AssetDB.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=2
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/default_gravity=18.0
+3d/default_linear_damp=0.05
+3d/default_angular_damp=0.25
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/anisotropic_filtering_level=2
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/size.mobile=1024
+anti_aliasing/quality/msaa_3d=0
+environment/defaults/default_clear_color=Color(0.08, 0.12, 0.2, 1)
