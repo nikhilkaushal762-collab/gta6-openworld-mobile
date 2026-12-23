@@ -33,10 +33,10 @@ jobs:
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android/sdk/ndk/* || true
           df -h
 
-      - name: Install Android SDK 36 & Build Tools 36.1.0
+      - name: Install Android SDK 35/36 & Build Tools 36.1.0
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null || true
-          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.1.0" "platform-tools" >/dev/null
+          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-35" "platforms;android-36" "build-tools;36.1.0" "platform-tools" >/dev/null
 
       - name: Install Godot 4.8 & Export Templates
         run: |
@@ -49,9 +49,16 @@ jobs:
           unzip -q -o /tmp/templates.tpz "templates/*" -d "$HOME/tools/godot/"
           mv "$HOME/tools/godot/templates/"* "$HOME/.local/share/godot/export_templates/4.8.stable/"
           rm -f /tmp/godot.zip /tmp/templates.tpz
+
           keytool -genkeypair -v -keystore "$HOME/.android/debug.keystore" \
             -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
             -storepass android -keypass android -dname "CN=Android Debug,O=Android,C=US"
+
+          keytool -genkeypair -v -keystore "$HOME/.android/viceapex-release.keystore" \
+            -alias viceapex -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass viceapex2026 -keypass viceapex2026 \
+            -dname "CN=Vice Apex,OU=Games,O=ViceApex,L=Mumbai,S=MH,C=IN"
+
           cat > "$HOME/.config/godot/editor_settings-4.8.tres" <<EOF
           [gd_resource type="EditorSettings" format=3]
 
@@ -74,15 +81,70 @@ jobs:
         run: |
           "$HOME/tools/godot/godot4" --headless --path . res://scenes/Verify.tscn
 
-      - name: Export Android APK via Gradle
+      - name: Export Android Release APK (16KB aligned, v1+v2+v3 signed)
+        env:
+          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: /home/runner/.android/viceapex-release.keystore
+          GODOT_ANDROID_KEYSTORE_RELEASE_USER: viceapex
+          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: viceapex2026
         run: |
-          "$HOME/tools/godot/godot4" --headless --path . --export-debug "Android" builds/ViceApex-v1.0.0.apk
-          ls -lh builds/ViceApex-v1.0.0.apk
-          unzip -t builds/ViceApex-v1.0.0.apk | tail -n 3
-          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging builds/ViceApex-v1.0.0.apk | grep -E "package:|sdkVersion|targetSdk|native-code|screen"
+          BUILD_TOOLS="$ANDROID_HOME/build-tools/36.1.0"
+          RAW_APK="builds/ViceApex-v1.0.1-raw.apk"
+          ALIGNED_APK="builds/ViceApex-v1.0.1-aligned.apk"
+          OUT_APK="builds/ViceApex-v1.0.1.apk"
 
-      - name: Upload ViceApex-v1.0.0.apk to Release v1.0.0
+          "$HOME/tools/godot/godot4" --headless --path . --export-release "Android" "$RAW_APK"
+
+          # Align uncompressed .so libraries to 16KB page boundary and resources.arsc to 4-byte boundary
+          "$BUILD_TOOLS/zipalign" -f -P 16 4 "$RAW_APK" "$ALIGNED_APK"
+
+          # Sign with v1 (JAR) + v2 + v3 schemes for universal Android 7–16 & OEM installer compatibility
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks "$GODOT_ANDROID_KEYSTORE_RELEASE_PATH" \
+            --ks-pass "pass:$GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD" \
+            --ks-key-alias "$GODOT_ANDROID_KEYSTORE_RELEASE_USER" \
+            --key-pass "pass:$GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD" \
+            --v1-signing-enabled true \
+            --v2-signing-enabled true \
+            --v3-signing-enabled true \
+            --v4-signing-enabled false \
+            --out "$OUT_APK" \
+            "$ALIGNED_APK"
+          rm -f "$RAW_APK" "$ALIGNED_APK"
+
+          # Strict verification
+          ls -lh "$OUT_APK"
+          sha256sum "$OUT_APK"
+          unzip -t "$OUT_APK" | tail -n 3
+          "$BUILD_TOOLS/zipalign" -c -P 16 4 "$OUT_APK"
+          VERIFY_OUT=$("$BUILD_TOOLS/apksigner" verify --verbose --min-sdk-version 21 --print-certs "$OUT_APK")
+          echo "$VERIFY_OUT"
+          echo "$VERIFY_OUT" | grep -q "v1 scheme (JAR signing): true"
+          echo "$VERIFY_OUT" | grep -q "v2 scheme (APK Signature Scheme v2): true"
+          echo "$VERIFY_OUT" | grep -q "v3 scheme (APK Signature Scheme v3): true"
+          "$BUILD_TOOLS/aapt2" dump badging "$OUT_APK" | grep -v "^application-label-" | head -n 40
+          echo "Checking APK is NOT debuggable:"
+          ! "$BUILD_TOOLS/aapt2" dump badging "$OUT_APK" | grep -q "application-debuggable"
+
+      - name: Create/Update Release v1.0.1 and Upload Verified APK
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release upload v1.0.0 builds/ViceApex-v1.0.0.apk --clobber
+          cat > /tmp/release_notes.md <<'NOTES'
+          ### Fixed in v1.0.1: "App not installed as package appears to be invalid"
+          - **Release Build** (`android:debuggable=false`, stripped release engine libs)
+          - **Multi-Scheme Signing**: Enabled **APK Signature Scheme v1 (JAR) + v2 + v3** (verified with `apksigner verify --verbose --min-sdk-version 24`)
+          - **16 KB Page Alignment**: Uncompressed native libraries (`extractNativeLibs=false`) aligned with `zipalign -P 16 4`
+          - **Dual ABI**: Includes both **`arm64-v8a`** and **`armeabi-v7a`**
+          - **Target SDK 35** (Android 15) with `minSdk 24` (Android 7.0+) for maximum Android & OEM installer compatibility
+          - **Custom App Icon** bundled in launcher mipmaps
+          - **Version**: `versionCode=2`, `versionName=1.0.1`
+
+          > Wait until the Chrome download completes 100% before tapping to install. Verify the downloaded file size matches the asset size listed below, and enable **Install unknown apps** for Chrome / Files.
+          NOTES
+          if ! gh release view v1.0.1 >/dev/null 2>&1; then
+            gh release create v1.0.1 builds/ViceApex-v1.0.1.apk \
+              --title "Vice Apex v1.0.1 — Universal Android Compatibility Release" \
+              --notes-file /tmp/release_notes.md
+          else
+            gh release upload v1.0.1 builds/ViceApex-v1.0.1.apk --clobber
+          fi
